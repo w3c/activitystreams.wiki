@@ -1,6 +1,6 @@
 There are four kinds of extensions to AS2 we want to track.
 
-0. ***Established vocabularies***. These are existing vocabularies that are adapted for AS2, such as [schema.org](http://schema.org/), [vcard](https://www.w3.org/TR/vcard-rdf/), or [Dublin Core](http://dublincore.org/documents/dc-rdf/). For these, we should:
+0. ***Established vocabularies***. These are existing vocabularies that are used in AS2 documents, such as [schema.org](http://schema.org/), [vcard](https://www.w3.org/TR/vcard-rdf/), or [Dublin Core](http://dublincore.org/documents/dc-rdf/). For these, we should:
   - Note them on an AS2 wiki page
   - *Possibly* add the namespaces to the AS2 context document. It's not clear what the acceptance criteria for this would be. The best way to discuss is via a Github issue. It would work like so: 
     ```json
