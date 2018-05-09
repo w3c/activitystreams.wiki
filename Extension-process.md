@@ -1,4 +1,4 @@
-There are four kinds of extensions to AS2 we'd want to track.
+There are four kinds of extensions to AS2 we want to track.
 
 0. ***Established vocabularies***. These are existing vocabularies that are adapted for AS2, such as [schema.org](http://schema.org/), [vcard](https://www.w3.org/TR/vcard-rdf/), or [Dublin Core](http://dublincore.org/documents/dc-rdf/). For these, we should:
   - Note them on an AS2 wiki page
