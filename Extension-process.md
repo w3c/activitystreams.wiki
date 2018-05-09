@@ -67,7 +67,7 @@ If an extension vocabulary is "well-established" (2+ implementations in producti
     "geographicalRestrictions": "dating:geographicalRestrictions"
     ```
 
-  - document them on the namespace HTML document.
+  - document them on the [namespace HTML document](https://www.w3.org/ns/activitystreams/).
 
   - implementations can either use the namespaced terms or the non-namespaced terms, and they'll still have the same identity:
 
