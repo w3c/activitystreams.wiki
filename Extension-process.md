@@ -22,7 +22,7 @@ These are things that are really specific for a particular implementation, or ar
   - use a namespace out there somewhere (http://yoursoftware.example/ns)
   - be linked to from the AS2 wiki page [[Extensions]]
 
-## Multiple-implementation extensions still in development
+## Extensions on track for publication
 
 For when we're experimenting with new problem areas that need new vocabulary terms, but we're not quite sure about them yet. For these, we should:
 
@@ -44,7 +44,7 @@ For when we're experimenting with new problem areas that need new vocabulary ter
     }
     ```
 
-## Well-established extensions
+## Mature extensions
 
 If an extension vocabulary is "well-established" (2+ implementations in production use, say?). For these, we should:
 
