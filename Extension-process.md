@@ -18,7 +18,10 @@ These are existing vocabularies that are used in AS2 documents, such as [schema.
 
 ## Single-implementation extensions
 
-These are things that are really specific for a particular implementation, or are only used once. These should:
+These are things that are really specific for a particular implementation, or are only used once. For example, pump.io includes internal database IDs and other debugging information under a pump.io namespace.
+
+These extensions should:
+  
   - use a namespace out there somewhere (http://yoursoftware.example/ns)
   - be linked to from the AS2 wiki page [[Extensions]]
 
