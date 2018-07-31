@@ -31,13 +31,13 @@ For when we're experimenting with new problem areas that need new vocabulary ter
 
   - Declare it with a Github issue
 
-  - use some kind of sub-namespace of AS2 (https://www.w3.org/ns/activitystreams/dating# or https://www.w3.org/ns/activitystreams#dating?)
+  - define a namespace to be used by all implementations, such as https://as2dating.example/ns/
 
   - Implementors use the namespace in their contexts and the namespaced values in their documents:
     ```json
     {
         "@context": ["https://www.w3.org/ns/activitystreams/",
-        {"dating": "https://www.w3.org/ns/activitystreams/dating#"}],
+        {"dating": "https://as2dating.example/ns/"}],
         "type": "Person",
         "dating:seekingGender": "any",
         "dating:geographicalRestrictions": {
@@ -51,7 +51,7 @@ For when we're experimenting with new problem areas that need new vocabulary ter
 
 If an extension vocabulary is "well-established" (2+ implementations in production use, say?). For these, we should:
 
-  - Suggest moving it to the main context document with a GH issue
+  - Suggest moving it to the main context document with a GitHub issue
 
   - Add the namespace to the main AS2 context document. For example:
     ```json
@@ -61,7 +61,7 @@ If an extension vocabulary is "well-established" (2+ implementations in producti
          "xsd": "http://www.w3.org/2001/XMLSchema#",
          "as": "https://www.w3.org/ns/activitystreams#",
          "ldp": "http://www.w3.org/ns/ldp#",
-         "dating": "https://www.w3.org/ns/activitystreams/dating#",
+         "dating": "https://as2dating.example/ns/",
     ```
 
   - Add the terms to the main AS2 context document, if there are no conflicts. For example,
