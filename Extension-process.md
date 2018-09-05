@@ -16,7 +16,7 @@ These are existing vocabularies that are used in AS2 documents, such as [schema.
     ```
   - *Possibly* add the terms to the AS2 context document when there is no conflict. No clear acceptance criteria yet.  The best way to discuss is via a Github issue. 
 
-## Single-implementation extensions
+## Single-implementation namespaces
 
 These are things that are really specific for a particular implementation, or are only used once. For example, pump.io includes internal database IDs and other debugging information under a pump.io namespace.
 
