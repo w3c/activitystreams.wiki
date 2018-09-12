@@ -71,8 +71,7 @@ If an extension vocabulary is "well-established" (2+ implementations in producti
          "xsd": "http://www.w3.org/2001/XMLSchema#",
          "as": "https://www.w3.org/ns/activitystreams#",
          "ldp": "http://www.w3.org/ns/ldp#",
-         "dating": "https://as2dating.example/ns/
-",
+         "dating": "https://as2dating.example/ns/",
     ```
 
   - Add the terms to the main AS2 context document, if there are no conflicts. For example,
