@@ -1,3 +1,5 @@
+**This proposal was rejected by the social CG on 12 September 2018. It's saved here for historical purposes.**
+
 External namespaces and terms can always be used by adding them to the `@context` property of an AS2 document.  
 
 It is helpful to developers if we:
