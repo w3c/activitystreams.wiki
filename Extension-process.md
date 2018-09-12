@@ -1,0 +1,1 @@
+AS2 does not have an extension process.
